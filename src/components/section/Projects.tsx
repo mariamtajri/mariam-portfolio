@@ -230,6 +230,15 @@ const Projects = () => {
   // project data - these are the main cards
   const projects = [
     {
+      title: "Budgetly: Personal Finance App",
+      description: "Designed and built a personal budgeting app with user sign-in and a Supabase database that tracks spending by category, shows how much of each budget has been used, tracks savings progress, and reminds users of credit card due dates. Try the live demo with sample data.",
+      technologies: ["React", "TypeScript", "Supabase", "Vercel"],
+      icon: FinancialModelingIcon,
+      detailsUrl: "",
+      demoUrl: "https://budgetly-khaki.vercel.app/",
+      githubUrl: "#"
+    },
+    {
       title: "AI Fashion Recommendation System",
       description: "Collaborated on the development of an AI-driven fashion recommendation system, supporting analysis of user preferences and trend-based recommendation logic.",
       technologies: ["AI/ML", "Data Analysis", "Python"],
@@ -487,10 +496,18 @@ const Projects = () => {
                     ))}
                   </div>
                   <div className="flex gap-3" style={{ marginTop: 'auto', paddingTop: '8px' }}>
-                    <Link to={project.detailsUrl} className="project-btn flex items-center gap-1" style={{ textDecoration: 'none', color: 'white' }} aria-label={`View ${project.title} project details`}>
-                      <ExternalLink className="h-4 w-4" aria-hidden="true" />
-                      Details
-                    </Link>
+                    {project.detailsUrl && (
+                      <Link to={project.detailsUrl} className="project-btn flex items-center gap-1" style={{ textDecoration: 'none', color: 'white' }} aria-label={`View ${project.title} project details`}>
+                        <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                        Details
+                      </Link>
+                    )}
+                    {project.demoUrl && (
+                      <a href={project.demoUrl} className="project-btn flex items-center gap-1" style={{ textDecoration: 'none', color: 'white' }} target="_blank" rel="noopener noreferrer" aria-label={`Open ${project.title} live demo in a new tab`}>
+                        <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                        Live Demo
+                      </a>
+                    )}
                     {project.githubUrl && project.githubUrl !== "#" && (
   <a href={project.githubUrl} className="project-btn-outline flex items-center gap-1" style={{ textDecoration: 'none' }} target="_blank" rel="noopener noreferrer" aria-label={`View ${project.title} source code on GitHub`}>
     <Code className="h-4 w-4" aria-hidden="true" />
