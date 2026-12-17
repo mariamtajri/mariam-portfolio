@@ -8,37 +8,98 @@ const Experience = () => {
   const themeColors = useThemeColors();
   const experiences = [
     {
-      title: "AI Model Trainer",
-      company: "Handshake",
-      location: "San Francisco",
-      period: "March 2026 - Present",
-      description: [
-        "Evaluated and annotated AI-generated outputs to improve model accuracy, tone, and response quality across diverse use cases",
-        "Identified patterns in model behavior and documented detailed feedback to guide iterative training improvements",
-        "Applied strong written communication skills to provide precise, structured evaluations aligned with project guidelines",
-
-      ]
-    },
-    {
       title: "Deal Sourcing & Startup Analysis Extern",
       company: "HP",
       location: "Remote",
       period: "April 2026 - Present",
       description: [
-        "Sourced and evaluated early-stage startups across emerging technology sectors for potential partnership and investment opportunities",
-        "Synthesized market research and competitive landscape analyses into clear written briefs for internal stakeholders",
-        "Communicated findings through structured presentations, translating complex financial and technical data for non-specialist audiences",
+        "Screened 2 early-stage startups for partnership and investment, and wrote 4 briefs synthesizing market research and competitive analysis for internal stakeholders",
+        "Presented findings and translated complex financial and technical data for non-specialist audiences",
+        "Used AI tools to turn complex financial and technical data into clear takeaways for non-specialist audiences",
+      ]
+    },
+    {
+      title: "Legislative Director",
+      company: "Office of Senator Saba Rahimi (ASUCD Senate)",
+      location: "Davis, CA",
+      period: "November 2026 - Present",
+      description: [
+        "Research and draft 4 pieces of legislation on student basic needs, transparency, and affordability, and recommend each to the Senate",
+        "Track the Senate agenda in Excel across weekly meetings and brief the senator on each item's impact",
+        "Coordinate with student groups to gather input that shapes each bill",
+      ]
+    },
+    {
+      title: "Junior Consultant",
+      company: "Davis Consulting Group",
+      location: "Davis, CA",
+      period: "September 2026 - Present",
+      description: [
+        "Partnered with four teammates on a VeChain client case, analyzing market size and financials in Excel",
+        "Co-created the slide deck and delivered a mock client presentation",
+      ]
+    },
+    {
+      title: "Externship",
+      company: "PwC Foundation with Bridge Homes",
+      location: "Remote",
+      period: "June 2026 - August 2026",
+      description: [
+        "Analyzed investment groups and competitors in the single-family rental market to identify trends",
+        "Developed recommendations to improve marketing onboarding and resident experience",
+        "Presented findings to PwC professionals",
+      ]
+    },
+    {
+      title: "Marketing & Social Board",
+      company: "Davis Women in Business",
+      location: "Davis, CA",
+      period: "March 2026 - Present",
+      description: [
+        "Run marketing and social for a club with 100+ person meetings, managing a 2,000+ follower Instagram account and the website",
+        "Organize guest speakers and Davis alumni for professional development workshops and help run the OWN IT conference",
+      ]
+    },
+    {
+      title: "Analyst",
+      company: "Finance & Investment Club",
+      location: "Davis, CA",
+      period: "March 2026 - Present",
+      description: [
+        "Completed analyst training in financial modeling and valuation",
+        "Helped fundraise $10k+ to launch the Franklin Templeton Bloomberg Lab at the UC Davis library",
+        "Attended workshops and coffee chats with finance professionals and networked with UC Davis alumni",
       ]
     },
     {
       title: "Policy Advocate",
       company: "CAIR CA",
       location: "Sacramento, CA",
-      period: "April 2026 - Present",
+      period: "April 2026",
       description: [
-        "Sourced and evaluated early-stage startups across emerging technology sectors for potential partnership and investment opportunities",
-        "Synthesized market research and competitive landscape analyses into clear written briefs for internal stakeholders",
-        "Communicated findings through structured presentations, translating complex financial and technical data for non-specialist audiences",
+        "Led a meeting with legislative staff at Muslim Day at the Capitol, making the case for AB 2017 (Eid state holidays) and SB 998 (Disability Discrimination Prevention Coordinator); both became law in 2026",
+        "Handled sensitive constituent and organizational matters with discretion and wrote correspondence and briefs",
+      ]
+    },
+    {
+      title: "AI Model Trainer",
+      company: "Handshake",
+      location: "Remote",
+      period: "March 2026 - Present",
+      description: [
+        "Evaluate and annotate 10+ AI-generated responses per week for accuracy, tone, and quality",
+        "Identify patterns in model behavior and write structured feedback that guides iterative training improvements",
+        "Aligned every evaluation with project guidelines to keep feedback consistent and precise",
+      ]
+    },
+    {
+      title: "E-Commerce Associate & Website Manager",
+      company: "Asma & Shumaila - Ethnic Clothing Brand",
+      location: "Fremont, CA",
+      period: "March 2021 - June 2024",
+      description: [
+        "Helped launch and manage an online store contributing to 20,000+ global sales",
+        "Analyzed customer engagement data to guide content strategy and grew the Instagram audience to 110,000+ followers",
       ]
     },
     {
@@ -47,20 +108,19 @@ const Experience = () => {
       location: "Palo Alto, CA",
       period: "April 2024 - June 2025",
       description: [
-        "Collected, organized, and analyzed experimental data to support ongoing biomedical research initiatives",
-        "Conducted literature research to evaluate emerging technologies and validate research hypotheses",
-        "Prepared written summaries and presentations communicating complex findings to supervisors and research teams",
+        "Collected and analyzed experimental data in Excel to uncover trends and validate hypotheses",
+        "Delivered 2 presentations of quantitative findings to cardiovascular research specialists",
+        "Reviewed literature on emerging technologies to recommend promising research approaches",
       ]
     },
     {
-      title: "E-Commerce Associate",
-      company: "Asma & Shumaila - Ethnic Clothing Brand",
-      location: "Fremont, CA",
-      period: "March 2021 - June 2024",
+      title: "Project Intern",
+      company: "Girls Who Code",
+      location: "Davis, CA",
+      period: "October 2024 - January 2025",
       description: [
-        "Helped launch and manage an online retail platform during COVID-19, contributing to 5,000+ global sales",
-        "Analyzed customer engagement data to refine content strategy and improve product visibility",
-        "Grew Instagram audience to 100,000+ followers through consistent, data-informed content planning",
+        "Collaborated on an AI-driven fashion recommendation system, applying programming to turn user data into personalized suggestions",
+        "Analyzed user preferences and built trend-based recommendation logic to improve how the system matched products to users",
       ]
     },
     {
@@ -83,7 +143,7 @@ const Experience = () => {
         "Delivered one-on-one and small-group tutoring in mathematics tailored to individual learning needs",
         "Developed strong communication, leadership, and instructional skills",
       ]
-    }
+    },
   ];
 
   return (
