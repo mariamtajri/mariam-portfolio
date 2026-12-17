@@ -5,7 +5,7 @@ import aboutMeJournalWebp400 from './journal.PNG';
 // Add your profile images here
 import profile1 from './profile1.jpg';
 import profile2 from './profile2.jpg';
-import profile3 from './profile3.JPEG';
+import profile3 from './profile3.jpg';
 
 import comingSoon from './coming_soon.png';
 import dividerPng from './divider.PNG';
