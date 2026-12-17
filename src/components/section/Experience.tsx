@@ -11,7 +11,7 @@ const Experience = () => {
       title: "Deal Sourcing & Startup Analysis Extern",
       company: "HP",
       location: "Remote",
-      period: "April 2026 - Present",
+      period: "April 2026 - August 2026",
       description: [
         "Screened 2 early-stage startups for partnership and investment, and wrote 4 briefs synthesizing market research and competitive analysis for internal stakeholders",
         "Presented findings and translated complex financial and technical data for non-specialist audiences",
