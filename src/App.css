@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+
 @font-face {
   font-family: 'Punk Babe';
   src: url('./assets/punkbabe/PUNKBABE TRIAL.ttf') format('truetype');
@@ -206,15 +208,15 @@ body {
 }
 
 .signature-name {
-  font-family: 'Punk Babe', sans-serif;
-  font-size: 2.5rem;
+  font-family: 'Great Vibes', cursive;
+  font-size: 3rem;
   background: linear-gradient(135deg, var(--color-pink-500) 0%, var(--color-pink-600) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: var(--color-pink-500);
   margin: 0;
   font-weight: normal;
-  letter-spacing: 2px;
+  letter-spacing: 1px;
   filter: drop-shadow(0 2px 4px rgba(200, 139, 149, 0.3));
   flex-shrink: 0;
   line-height: 1;
@@ -631,7 +633,7 @@ body {
 /* Responsive */
 @media (max-width: 768px) {
   .signature-name {
-    font-size: 2rem;
+    font-size: 2.4rem;
   }
   
   .main-content {
@@ -732,7 +734,7 @@ body {
   }
 
   .signature-name {
-    font-size: 1.75rem !important;
+    font-size: 2.1rem !important;
   }
 
   .mobile-menu-btn {
